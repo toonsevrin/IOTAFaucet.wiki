@@ -7,6 +7,7 @@ In cryptocurrencies, faucet websites are extremely common. In this tutorial I wi
 * This tutorial **won't be easy**, but I'll be there every step of the way to help you!!
 * You will write the backend in **java** and use [mongodb](https://www.mongodb.com/) as datastore
 * If you're only interested in the IOTA related parts, you can skip the database and frontend parts of the tutorial
+* You do not really need any IOTA experience/knowledge, to it will definitely help
 
 ## What will you learn
 * Writing a failure-proof payout system
