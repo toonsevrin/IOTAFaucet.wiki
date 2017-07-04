@@ -1,6 +1,6 @@
 # Transaction
 
-##Anatomy
+## Anatomy
 A transaction in IOTA consists of 2673 trytes (if encoded). When you decode the trytes you get a transaction object which has the following values:
 
 * hash: String 81-trytes unique hash of this transaction
