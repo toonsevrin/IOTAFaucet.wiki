@@ -1,4 +1,4 @@
-### Fundamental concepts
+#### Fundamental concepts
 0. **[Trinary](https://github.com/toonsevrin/IOTAFaucet/wiki/Trinary)**
 1. **[Seeds](https://github.com/toonsevrin/IOTAFaucet/wiki/Seeds)**
 2. **[Addresses](https://github.com/toonsevrin/IOTAFaucet/wiki/Addresses)**
