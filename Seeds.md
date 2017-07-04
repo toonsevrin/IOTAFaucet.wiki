@@ -15,3 +15,6 @@ In IOTA, we provide you with 3 security levels to choose from. A security level 
 | 3	|    243-trits (high)   |
 
 243-trits security is advised. The client libraries make it possible to easily switch and choose from a security level.
+
+
+[Click here for more information on generating addresses](https://learn.iota.org/tutorial/generating-addresses-learn-the-basics)
