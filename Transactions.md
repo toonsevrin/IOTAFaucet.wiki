@@ -1,4 +1,4 @@
-# Transaction
+# Transactions
 
 ## Anatomy
 A transaction in IOTA consists of 2673 trytes (if encoded). When you decode the trytes you get a transaction object which has the following values:
