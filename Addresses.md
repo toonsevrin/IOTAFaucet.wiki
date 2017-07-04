@@ -18,3 +18,4 @@ To deduct funds from an address, the [transaction](#) has to be signed. Because 
 
 To get a seeds balance the libraries will go over your key indices until one has an address without any transactions. All the previous address balances will be added up and this is the _seed balance_ you see in the wallet. As you can see this doesn't scale very well if you make a lot of addresses.
 
+[Click here for more information on generating addresses](https://learn.iota.org/tutorial/generating-addresses-learn-the-basics)
